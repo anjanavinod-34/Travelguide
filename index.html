@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Guide</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+<!-- bootstrap cdn -->
+    
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<!-- bootstrap icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- fontawesome -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+<!-- google fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Great+Vibes&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap" rel="stylesheet">
+
+</head>
+
+
+
+<body>
+   
+
+<div id="home" >
+         
+              <!-- navbar -->
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><span class="fs-1 text-warning">Travel</span> Guide</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 px-5 py-2">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Packages
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Transport</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Hotels</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Blogs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Support</a>
+              </li>
+      
+            </ul>
+           
+          </div>
+        </div>
+      </nav>
+  
+ <div class="caption">
+    <span class="bold">Travel</span><br>
+    <span class="cursive">far enough,</span><br>
+    <span class="bold">You meet</span><br>
+    <span class="cursive">yourself</span>
+  </div>
+
+
+
+  
+  <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#enquiryModal">ENQUIRY</button>
+
+
+
+
+  <!-- Enquiry Modal -->
+<div class="modal fade" id="enquiryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title w-100 text-center">PLEASE SHARE YOUR DETAILS</h5>
+      </div>
+      
+      <div class="modal-body ">
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Name">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email">
+          </div>
+          <div class="mb-3">
+            <input type="tel" class="form-control" placeholder="Phone Number">
+          </div>
+          <div class="mb-3">
+            <select class="form-select">
+              <option selected disabled>your preference</option>
+              <option >Honeymoon</option>
+              <option>Family Trip</option>
+              <option >Adventure</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <input type="number" class="form-control" placeholder="number of members">
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="3" placeholder="Messages"></textarea>
+          </div>
+        </form>
+      </div>
+      
+      <div class="modal-footer d-flex justify-content-center">
+     
+        <button type="submit" class="violetBtn rounded py-2 px-4">SUBMIT</button>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+
+  
+
+  
+  
+  
+  <div id="packages">
+  
+  <h1 class="text-center m-5">HONEYMOON PACKAGES</h1>
+  
+  
+  <div class="packageContent d-flex  justify-content-center p-4">
+  
+      <!-- CARD 1 -->
+      
+      
+  
+       <div class="card p-3 rounded" style="width: 18rem;">
+          
+        <img  height="250px"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSNw_kI8FlnZd8evQpYqzJ5QbmNzapQ0zDQ&s" class="card-img-top" alt="...">
+        <div class="card-body text-center">
+          <h5 class="card-title">Kerala Honeymoon Packages</h5>
+          <span  class="date">(04 Nights / 05 Days)</span>
+          <p class="card-text ">A honeymoon to Kerala in the notion why this incredible place is called one of the paradises on earth and called "God’s own country.</p>
+           <div class="mb-auto text-center"><a href="#" class="btn btn-primary">BOOK NOW</a></div>
+        </div>
+      </div>
+  
+  
+      <!-- CARD 2 -->
+      
+      <div class="card  p-3 rounded" style="width: 18rem;">
+          
+        <img  height="250px"src="https://thumbs.dreamstime.com/b/romantic-couple-dressed-matching-white-attire-walking-hand-hand-along-wooden-pier-ocean-tranquil-cloud-filled-369253150.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-center">
+          <h5 class="card-title">Maldives Honeymoon Packages</h5>
+          <span  class="date">(05 Nights / 06 Days)</span>
+          <p class="card-text">Make the journey to Goa  <br>onboard Cordelia Cruises as beautiful as the destination. Premium Cruise with World class amenities.</p>
+           <div class="mb-auto text-center"><a href="#" class="btn btn-primary">BOOK NOW</a></div>      </div>
+      </div>
+      
+      <!-- CARD 3 -->
+        <div class="card p-3 rounded" style="width: 18rem;">
+          
+        <img  height="250px"src="https://www.shutterstock.com/image-photo/austria-salzburg-young-couple-skiing-600nw-2366362795.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-center">
+          <h5 class="card-title ">Manali Honeymoon Packages</h5>
+          <span  class="date">(07 Nights / 08 Days)</span>
+          <p class="card-text">A serene destination crowned by the snow-clad peaks of the Himalayas,lush green hillsides, tall pine trees, pristine lakes and verdant landscapes.</p>
+         <div class="mb-auto text-center"><a href="#" class="btn btn-primary">BOOK NOW</a></div>      </div>
+      </div>
+      
+      <!-- CARD 4 -->
+       <div class="card p-3 rounded" style="width: 18rem;">
+          
+        <img  height="250px"src="https://res.cloudinary.com/dyiffrkzh/image/upload/c_fill,f_auto,fl_progressive.strip_profile,g_center,h_400,q_auto,w_700/v1701346515/bbj/dzboiwgb7kcf8hznbiq2.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-center">
+          <h5 class="card-title">Goa Honeymoon Packages</h5>
+          <span  class="date">(04 Nights / 05 Days)</span>
+          <p class="card-text">Make the journey to Goa onboard Cordelia Cruises as beautiful as the destination. Premium Cruise with World class amenities.</p>
+             <div class="mb-auto text-center"><a href="#" class="btn btn-primary">BOOK NOW</a></div>
+        </div>
+      </div>
+  
+  </div>
+  
+  <div class=" text-center my-4">
+    <a href="#" class=" packBtn rounded-pill px-4 py-2">MORE PACKAGES</a>
+  </div>
+  
+  
+  
+  
+  
+
+</div>
+  
+<div id="tours">
+
+
+  <h1 class="text-center m-3">SPECIAL KERALA FESTIVAL TOURS</h1>
+  
+
+  <!-- carousel -->
+
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner position-relative">
+    <div class="carousel-item active">
+      <img height="300px" src="https://images.pexels.com/photos/20258867/pexels-photo-20258867.jpeg?cs=srgb&dl=pexels-adhwaith-chandran-214377112-20258867.jpg&fm=jpg" class="d-block w-100" alt="...">
+       <div class="carousel-caption d-none d-md-block d-flex flex-column justify-content-center align-items-center position-absolute bottom-3">
+        <h1 class="kadhaTitle text-primary fw-bold">KADHAKALI</h1>
+        <p>Some representative placeholder content for the first slide.</p>
+        <button class="text-dark bg-info rounded p-2">More Details</button>
+      </div>
+     
+    </div>
+
+    <div class="carousel-item ">
+      <img  height="300px" src="https://i.pinimg.com/originals/9c/02/a2/9c02a2d2e873b523052d8052e0213bd1.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block d-flex flex-column justify-content-center align-items-center position-absolute top-1 ">
+        <h1 class="kadhaTitle text-primary fw-bold">THRISSUR POORAM</h1>
+        <p>Some representative placeholder content for the first slide.</p>
+        <button class="text-dark bg-info rounded p-2">More Details</button>
+    </div>
+  </div>
+
+    
+    <div class="carousel-item ">
+      <img height="300px" src="https://3.imimg.com/data3/OO/GW/MY-10448422/south-india-tour-packages.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block d-flex flex-column justify-content-center align-items-center  position-absolute bottom-5">
+        <h1 class="kadhaTitle text-primary fw-bold">KERALA BOAT RACE</h1>
+        <p>Some representative placeholder content for the first slide.</p>
+        <button class="text-dark bg-info rounded p-2">More Details</button>
+    </div>
+
+    </div>
+
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+<div class="tourSnaps">
+
+  <!-- left side youtube vdo -->
+
+  <div class="container my-5">
+    <div class="row g-1">
+      <div class="col-md-6">
+        
+        <iframe width="600" height="392" src="https://www.youtube.com/embed/R83BlU5nnbs" title="Signature Video  | Kerala Tourism | Experience God’s Own Country" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       
+  
+      </div>
+  
+      <!-- image gallery -->
+  
+  
+      <div class="col-md-6 imgGallery">
+  
+        <div class="row g-1">
+          
+          <!-- column 1 -->
+
+          <div class="col-md-3 d-flex flex-column gap-1">
+            <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYkmK2EkJ_YYCFlral80Vo3Abaa6JrGnrQOGK0_uNLtj5-3GJo" class="img-fluid" alt="">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Kathakali_BNC.jpg/250px-Kathakali_BNC.jpg" class="img-fluid" alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wyOaWZZuuU7C9TtNt47nbcsqwKXtzpep6g&s "  class="img-fluid"alt="">
+          </div>
+
+          <!-- column 2 -->
+
+          <div class="col-md-2 d-flex flex-column gap-1">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Onapookkalam.jpg/1200px-Onapookkalam.jpg" class="img-fluid" alt="">
+            <img src="https://i.pinimg.com/736x/3d/3d/6b/3d3d6bd33a385ec604331077135124e1.jpg" class="img-fluid h-100 " alt="">
+          </div>
+          
+
+          <!-- column 3 -->
+            <div class="col-md-2 d-flex flex-column gap-1">
+          
+           <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYkmK2EkJ_YYCFlral80Vo3Abaa6JrGnrQOGK0_uNLtj5-3GJo"  alt="">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Kerala_boatrace.jpg/330px-Kerala_boatrace.jpg" class="img-fluid w-100" alt="">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Thikoti_shasthapan_theyyam_1.jpg"  class="img-fluid h-100" alt="">
+         
+
+            </div>
+         
+
+        </div>
+        
+      </div>
+    </div>
+
+
+
+  </div>
+
+  
+
+
+   <h1 class="text-center">NORTH INDIAN TOURS</h1>
+
+   <div class="northTours d-flex  justify-content-center p-4 gap-5">
+  
+      <!-- CARD 1 -->
+      
+      
+  
+  <div class="tourCard p-3 rounded border" style="width:14rem;">
+
+    <div class="tour-card position-relative"> 
+
+        <img  height="220px"src="https://www.vacationstravel.com/wp-content/uploads/2024/09/shutterstock_2485232237.jpg" class="card-img-top rounded" alt="...">
+
+        <div class="overlayContent d-flex flex-column justify-content-center align-items-center text-white position-absolute rounded">
+          <h4 class="mb-2">VARANASI</h4>
+          <p class="text-dark mb-5">Rs: <span class="text-primary fw-bolder ">12000/person</span></p>
+          <button class=" bg-danger rounded-pill">BOOK NOW</button>
+
+        </div>
+
+      </div>  
+
+      
+    </div>
+  
+  
+      <!-- CARD 2 -->
+      
+      <div class="tourCard p-3 rounded border" style="width:14rem;">
+
+    <div class="tour-card position-relative"> 
+
+        <img  height="220px"src="https://indianetzone.wordpress.com/wp-content/uploads/2019/07/s1.jpg?w=272&h=181" class="card-img-top rounded" alt="...">
+
+        <div class="overlayContent d-flex flex-column justify-content-center align-items-center text-white position-absolute rounded">
+          <h4 class="mb-2">KASHMIR</h4>
+          <p class="text-dark mb-5">Rs: <span class="text-primary fw-bolder ">20000/person</span></p>
+          <button class=" bg-danger rounded-pill">BOOK NOW</button>
+
+        </div>
+
+      </div>  
+
+      
+    </div>
+
+      <!-- CARD 3 -->
+        <div class="tourCard p-3 rounded border" style="width:14rem;">
+
+    <div class="tour-card position-relative"> 
+
+        <img  height="220px"src="https://travelheal.com/wp-content/uploads/2025/04/image-51.png" class="card-img-top rounded" alt="...">
+
+        <div class="overlayContent d-flex flex-column justify-content-center align-items-center text-white position-absolute rounded">
+          <h4 class="mb-2">PUNJAB</h4>
+          <p class="text-dark mb-5">Rs: <span class="text-primary fw-bolder ">14000/person</span></p>
+          <button class=" bg-danger rounded-pill">BOOK NOW</button>
+
+        </div>
+
+      </div>  
+
+      
+    </div>
+      
+      <!-- CARD 4 -->
+
+       <div class="tourCard p-3 rounded border" style="width:14rem;">
+
+    <div class="tour-card position-relative"> 
+
+        <img  height="220px"src="https://media.istockphoto.com/id/175757833/photo/camel-in-desert.jpg?s=612x612&w=0&k=20&c=_1E54-pN6yHBROicfmkhNJkg3mEu-8hRNjfYSrbqkeA=" class="card-img-top rounded" alt="...">
+
+        <div class="overlayContent d-flex flex-column justify-content-center align-items-center text-white position-absolute rounded">
+          <h4 class="mb-2">RAJASTHAN</h4>
+          <p class="text-dark mb-5">Rs: <span class="text-primary fw-bolder ">18000/person</span></p>
+          <button class=" bg-danger rounded-pill">BOOK NOW</button>
+
+        </div>
+
+      </div>  
+
+      
+    </div>
+  
+  </div>
+
+
+</div>
+
+</div>
+
+
+<hr>
+
+
+<div id="Features">
+
+  <h1 class="text-center mb-4">OUR PREMIUM FEATURES</h1>
+
+  <h2 class="text-danger text-center fw-lighter fs-4 subHead">we will make your dreams come true</h2>
+
+
+ <div class="Fcards d-flex justify-content-center p-4 gap-5">
+  
+<!-- Fcard1 -->
+<div class="featureCard border p-4 rounded-5 text-center" style="width:15rem; height:250px;">
+  
+
+  <div class="rounded-circle d-flex justify-content-center align-items-center mx-auto mb-2" >
+    <img class="rounded-circle"   style="width:160px; height:160px;" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsuisf0fTU53jvCMBtPJ4JdmtojHwFyAmq9Ko70f01syr6WL3z" 
+         alt="..." style="width:120px; height:120px; object-fit:contain;">
+  </div>
+
+
+  <h5 class="card-title fw-bold mt-2 mb-1">FREE BIKE RIDE</h5>
+  <a href="#" style="color:blueviolet;" class="fw-semibold text-decoration-none">Learn More</a>
+</div>
+
+
+  <!-- Fcard2 -->
+
+<div class="featureCard border p-4 rounded-5 text-center" style="width:15rem; height:250px;">
+  
+
+  <div class="rounded-circle d-flex justify-content-center align-items-center mx-auto mb-2" >
+    <img class="rounded-circle"   style="width:160px; height:160px;" src="https://img.freepik.com/free-vector/campfire-concept-illustration_114360-7418.jpg" 
+         alt="..." style="width:120px; height:120px; object-fit:contain;">
+  </div>
+
+
+  <h5 class="card-title fw-bold mt-2 mb-1">CAMP FIRE</h5>
+  <a href="#" style="color:blueviolet;" class="fw-semibold text-decoration-none">Learn More</a>
+</div>
+
+
+
+  <!-- Fcard3 -->
+  <div class="featureCard border p-4 rounded-5 text-center" style="width:15rem; height:250px;">
+  
+
+  <div class="rounded-circle d-flex justify-content-center align-items-center mx-auto mb-2" >
+    <img class="rounded-circle"   style="width:160px; height:160px;" src="https://cdnl.iconscout.com/lottie/premium/preview/call-center-animation-gif-download-3605739.png " 
+         alt="..." style="width:120px; height:120px; object-fit:contain;">
+  </div>
+
+
+  <h5 class="card-title fw-bold mt-2 mb-1">24X7 SUPPORT</h5>
+  <a href="#" style="color:blueviolet;" class="fw-semibold text-decoration-none">Learn More</a>
+</div>
+
+
+
+
+  <!-- Fcard4 -->
+   <div class="featureCard border p-4 rounded-5 text-center" style="width:15rem; height:250px;">
+  
+ <div class="rounded-circle d-flex justify-content-center align-items-center mx-auto mb-2" >
+ 
+    <img class="rounded-circle"   style="width:160px; height:160px;" src="https://i.pinimg.com/236x/1d/fb/2f/1dfb2f7cfb76190864e718c9ce0f759c.jpg " 
+         alt="..." style="width:120px; height:120px; object-fit:contain;">
+  </div>
+
+
+  <h5 class="card-title fw-bold mt-2 mb-1"> FREE BIKE RIDE</h5>
+  <a href="#" style="color:blueviolet;" class="fw-semibold text-decoration-none">Learn More</a>
+</div>
+ 
+
+ </div>
+
+</div>
+
+
+<div id="ratings" class="py-5 bg-light">
+
+
+<div class="mb-5 text-center">
+
+<i class="bi bi-envelope-paper-heart text-warning fs-1 " ></i>
+
+  <h5 class=" fw-normal fs-3  text-center " style="font-family: 'Dancing Script', cursive;color: blue;">Our customers love</h5>
+
+</div>
+
+
+<div class="reviewCard d-flex justify-content-evenly align-items-center gap-5">
+
+  <div class="card" style="width: 18rem;">
+    <img src="https://www.shutterstock.com/image-photo/happy-smilng-couple-taking-selfie-260nw-2108467688.jpg" class="card-img-top" alt="...">
+     <div class="text-success text-center fs-3 mb-2">
+              ★★★★☆
+            </div>
+    <div class="card-body">
+      <h5 class="card-title">Micheal & Jenny</h5>
+      <p class="card-text">"We created lots of wonderful memories and the trip was so nice"</p>
+      
+    </div>
+  </div>
+
+
+  
+   <div class="card" style="width: 18rem;">
+    <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkGBnXJv-MgNX8oQGCMO2FNpqX__0npBED0caVwGNBG-Us8L94" class="card-img-top" alt="...">
+     <div class="text-success text-center fs-3 mb-2">
+              ★★★★☆
+            </div>
+    <div class="card-body">
+      <h5 class="card-title">Rohith & Amrutha</h5>
+      <p class="card-text">"A truly satisfying experience. Travel Guide have a great coordination."</p>
+      
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIozlx_kusnk_Rovxtve-b7dgfT3icYll4m3n6M9DibS5mHd_PfZW7hqJw4sJy4FpKSmA&usqp=CAU" class="card-img-top" alt="...">
+     <div class="text-success text-center fs-3 mb-2">
+              ★★★★☆
+            </div>
+    <div class="card-body">
+      <h5 class="card-title">James & Anna</h5>
+      <p class="card-text">"They have really good packages at reasonable rates"</p>
+      
+    </div>
+  </div>
+  
+
+
+  
+</div>
+
+
+<footer class="footer text-white pt-5 pb-3" style="background-color: #001f4d;">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      
+      <!-- About Us -->
+      <div class="col-md-4 mb-4 ">
+        <h5 class="fw-bold text-danger">ABOUT US</h5>
+        <ul class="list-unstyled fs-4 "  style="line-height:2.1">
+          <li><a href="#" class="text-white text-decoration-none">Our Company</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Our Management</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Connections</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Annual Reports</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Our Network</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-4 mb-4 text-center">
+        <h5 class="fw-bold text-danger">SOCIAL MEDIA</h5>
+        <div class="d-flex justify-content-center gap-4 fs-4 mt-3">
+          <a href="#" class="text-white"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Explore the World -->
+      <div class="col-md-4 mb- text-center">
+        <img src="https://balash.netlify.app/assets/images/Trip-amico.png" alt="Explore the World" class="img-fluid mb-2" style="max-width:150px;">
+        <p class="fw-bold">Explore the World</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="text-center mt-4 border-top pt-3">
+    <small>© Travel Guide 2025 | Developed by <span class="fw-bold text-warning">ANJANA VINOD</span></small>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+  
+
+        
+    
+
+     
+</body>
+<!-- bootstrap script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>

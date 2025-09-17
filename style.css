@@ -1,0 +1,112 @@
+#home{
+    background-image: url('https://wallpapers.com/images/hd/travel-hd-axhrsecphqby11wk.jpg');
+    background-size: cover;
+     height:100vh;               
+      width: 100%;  
+}
+
+.caption{
+
+    margin-left:60%;
+    font-weight:700;
+    font-size: 50px;
+    margin-right:30%; 
+    text-align: center;
+}
+
+.caption {
+      text-align: center;
+      color: white;
+      font-size: 4rem;
+      line-height: 1.2;
+    }
+
+    .caption .bold {
+      font-weight: bold;
+      font-size: 2.5rem;
+    }
+
+    .caption .cursive {
+      font-family: "Brush Script MT", cursive;
+      font-size: 2rem;
+    }
+
+.btn-success{
+   margin-left:50%;
+  
+
+}
+
+
+.packBtn{
+    background-color: #00008B;
+    color: white;
+    text-decoration: none;
+}
+
+.packBtn:hover{
+    background-color: orangered;  
+}
+
+
+
+.card{
+    line-height: 1.6rem;
+}
+.card:hover{
+      box-shadow: 0px 20px 20px rgba(0,0,0,0.2); 
+
+}
+.date{
+    color:red;
+}
+
+.card-text{
+
+    text-align: justify;
+    line-height: 1.7rem;
+}
+
+.violetBtn{
+
+    background-color:darkviolet;
+    color: white;
+    text-decoration: none;
+    
+}
+.kadhaTitle{
+    color:rgb(2, 0, 139);
+    -webkit-text-stroke: 1px white;  
+    
+
+}
+
+.imgGallery{
+    object-fit: cover;
+}
+
+
+
+.overlayContent{
+ 
+    top:0px;
+    left: 0px;
+    background-color: aqua;
+    opacity:0;
+    height:100%;
+    width:100%;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.tour-card:hover .overlayContent {
+  opacity: 1;
+}
+
+.subHead{
+ font-family: "Dancing Script", cursive;
+}
+
+
+.featureCard{
+    background-color:whitesmoke;
+}
